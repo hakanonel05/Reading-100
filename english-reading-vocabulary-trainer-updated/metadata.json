@@ -1,0 +1,6 @@
+{
+  "name": "English Reading & Vocabulary Trainer",
+  "description": "Interactive CEFR-leveled English reading passages, comprehension tests, and vocabulary progress tracker based on '100 Reading Passages'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
